@@ -5,61 +5,85 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Form</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <form>
-    <div>
-      <label for="name">Siapa nama anda?</label>
-      <div>
-        <input type="text" id="name" name="name">
-      </div>
-      <label for="age">Berapa umur anda?</label>
-      <div>
-        <input type="number" id="age" name="age">
-      </div>
-      <label>Apa jenis kelamin anda?</label>
-      <div>
-        <input type="radio" id="gender1" name="gender" value="Laki-Laki">
-        <label for="gender1">Laki-Laki</label>
-        <input type="radio" id="gender2" name="gender" value="Perempuan">
-        <label for="gender2">Perempuan</label>
-      </div>
-      <label>Apakah anda perokok?</label>
-      <div>
-        <input type="radio" id="yes" name="smoker" value="Ya">
-        <label for="yes">Ya</label>
-        <input type="radio" id="no" name="smoker" value="Tidak">
-        <label for="no">Tidak</label>
-      </div>
-      <label>Jika anda perokok, rokok apa yang anda pernah coba?</label>
-      <div>
-        <div>
-          <input type="checkbox" id="gudang-garam" name="smoker" value="Gudang Garam Filter">
-          <label for="gudang-garam">Gudang Garam Filter</label>
-        </div>
-        <div>
-          <input type="checkbox" id="lucky-strike" name="smoker" value="Lucky Strike">
-          <label for="lucky-strike">Lucky Strike</label>
-        </div>
-        <div>
-          <input type="checkbox" id="marlboro" name="smoker" value="Marlboro">
-          <label for="marlboro">Marlboro</label>
-        </div>
-        <div>
-          <input type="checkbox" id="esse" name="smoker" value="Esse">
-          <label for="esse">Esse</label>
-        </div>
-      </div>
-      <div>
-        <button type="submit">Submit</button>
-        <button type="reset">Reset</button>
-      </div>
+  <div class="header-box">
+    <input type="text" value="Form Survey Perokok">
+    <div class="button-link">
+      <a href="index.html">Pertanyaan</a>
+      <a href="result.html">Jawaban</a>
     </div>
-  </form>
-
-  <br>
-  <a href="result.html">See Result</a>
+  </div>
+  <div class="box">
+    <form>
+      <div class="all-box">
+        <div class="purple-line"></div>
+        <h1>Form Survey Perokok</h1>
+      </div>
+      <div class="all-box form-box">
+        <label for="name">Siapa nama anda?</label>
+        <div>
+          <input type="text" id="name" name="name" placeholder="Jawaban Anda">
+        </div>
+      </div>
+      <div class="all-box form-box">
+        <label for="age">Berapa umur anda?</label>
+        <div>
+          <input type="number" id="age" name="age" placeholder="Jawaban Anda">
+        </div>
+      </div>
+      <div class="all-box form-box">
+        <label>Apa jenis kelamin anda?</label>
+        <div>
+          <input type="radio" id="gender1" name="gender" value="Laki-Laki">
+          <label for="gender1">Laki-Laki</label>
+          <div>
+            <input type="radio" id="gender2" name="gender" value="Perempuan">
+            <label for="gender2">Perempuan</label>
+          </div>
+        </div>
+      </div>
+      <div class="all-box form-box">
+        <label>Apakah anda perokok?</label>
+        <div>
+          <input type="radio" id="yes" name="smoker" value="Ya">
+          <label for="yes">Ya</label>
+          <div>
+            <input type="radio" id="no" name="smoker" value="Tidak">
+            <label for="no">Tidak</label>
+          </div>
+        </div>
+      </div>
+      <div class="all-box form-box">
+        <label>Jika anda perokok, rokok apa yang anda pernah coba?</label>
+        <div>
+          <div>
+            <input type="checkbox" id="gudang-garam" name="smoker" value="Gudang Garam Filter">
+            <label for="gudang-garam">Gudang Garam Filter</label>
+          </div>
+          <div>
+            <input type="checkbox" id="lucky-strike" name="smoker" value="Lucky Strike">
+            <label for="lucky-strike">Lucky Strike</label>
+          </div>
+          <div>
+            <input type="checkbox" id="marlboro" name="smoker" value="Marlboro">
+            <label for="marlboro">Marlboro</label>
+          </div>
+          <div>
+            <input type="checkbox" id="esse" name="smoker" value="Esse">
+            <label for="esse">Esse</label>
+          </div>
+        </div>
+      </div>
+      <div>
+        <button type="submit">Kirim</button>
+        <button type="reset">Kosongkan formulir</button>
+      </div>
+    </form>
+    <br>
+  </div>
 </body>
 
 </html>
