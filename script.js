@@ -1,10 +1,10 @@
-const survey = document.querySelector("form");
+const survey = $("form");
 const result = JSON.parse(window.localStorage.getItem("result")) || []
 
-survey.addEventListener("submit", function (event) {
+survey.on("submit", function (event) {
   event.preventDefault();
 
-  const form = new FormData(event.target);
+  const form = new URLSearchParams($(this).serialize());
   const data = Object.fromEntries(form.entries());
 
   data.product = form.getAll("product");
@@ -12,6 +12,6 @@ survey.addEventListener("submit", function (event) {
   result.push(data);
   window.localStorage.setItem("result", JSON.stringify(result));
 
-  survey.reset();
+  survey.trigger("reset");
   window.location.href = "/3/result.html";
 })

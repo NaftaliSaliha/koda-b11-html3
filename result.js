@@ -1,20 +1,20 @@
-const tbody = document.querySelector("tbody");
+const tbody = $("tbody");
 
 const result = JSON.parse(window.localStorage.getItem("result")) || []
 
 let num = 1;
 
 result.forEach(e => {
-  const tr = document.createElement("tr");
-  const td = document.createElement("td");
+  const tr = $("<tr>");
+  const td = $("<td>");
 
-  td.textContent = num++;
+  td.text(num++);
 
   tr.append(td);
 
   Object.values(e).forEach(el => {
-    const td = document.createElement("td");
-    td.textContent = el;
+    const td = $("<td>");
+    td.text(el);
     tr.append(td);
   })
 
