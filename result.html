@@ -5,28 +5,28 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Survey Result</title>
-  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
 </head>
 
-<body>
-  <div class="header-box">
-    <input type="text" value="Form Survey Perokok">
-    <div class="button-link">
-      <a href="index.html">Pertanyaan</a>
-      <a href="result.html">Jawaban</a>
+<body class="bg-violet-100 m-0 font-sans">
+  <div class="bg-white py-5 pt-5 mb-2.5">
+    <input type="text" value="Form Survey Perokok" id="title" class="text-xl ml-5">
+    <div class="w-2/12 mx-auto mt-5 pb-2.5">
+      <a href="index.html" class="text-zinc-800 py-2.5 px-3.5 hover:bg-slate-100">Pertanyaan</a>
+      <a href="result.html" class="text-zinc-800 py-2.5 px-3.5 hover:bg-slate-100">Jawaban</a>
     </div>
   </div>
-  <div class="box all-box">
-    <table>
-      <thead>
-        <tr>
-          <td>#</td>
-          <td>Nama</td>
-          <td>Umur</td>
-          <td>Jenis Kelamin</td>
-          <td>Perokok</td>
-          <td>Produk</td>
+  <div class="w-3/6 my-0 mx-auto bg-white rounded-lg text-slate-950 border border-slate-300">
+    <table class="w-full border border-slate-400">
+      <thead class="bg-indigo-600 text-white">
+        <tr class="*:border border-slate-400 h-12">
+          <th>#</th>
+          <th>Nama</th>
+          <th>Umur</th>
+          <th>Jenis Kelamin</th>
+          <th>Perokok</th>
+          <th>Produk</th>
         </tr>
       </thead>
       <tbody>

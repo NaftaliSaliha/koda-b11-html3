@@ -5,83 +5,82 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Form</title>
-  <!-- <link rel="stylesheet" href="style.css"> -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
 </head>
 
 <body class="bg-violet-100 m-0 font-sans">
-  <div class="header-box">
-    <input type="text" value="Form Survey Perokok">
-    <div class="button-link">
-      <a href="index.html">Pertanyaan</a>
-      <a href="result.html">Jawaban</a>
+  <div class="bg-white py-5 pt-5 mb-2.5">
+    <input type="text" value="Form Survey Perokok" class="text-xl ml-5" id="title">
+    <div class="w-2/12 mx-auto mt-5 pb-2.5">
+      <a href="index.html" class="text-zinc-800 py-2.5 px-3.5 hover:bg-slate-100">Pertanyaan</a>
+      <a href="result.html" class="text-zinc-800 py-2.5 px-3.5 hover:bg-slate-100">Jawaban</a>
     </div>
   </div>
-  <div class="w-3/6">
+  <div class="w-3/6 my-0 mx-auto">
     <form>
-      <div class="all-box">
-        <div class="purple-line"></div>
-        <h1>Form Survey Perokok</h1>
+      <div class="bg-white rounded-lg text-slate-950 border border-slate-300">
+        <div class="bg-indigo-600 h-2.5 rounded-t-lg"></div>
+        <h1 class="px-6 text-4xl py-6">Form Survey Perokok</h1>
       </div>
-      <div class="all-box form-box">
+      <div class="bg-white rounded-lg text-slate-950 border border-slate-300 my-2.5 p-6">
         <label for="name">Siapa nama anda?</label>
         <div>
-          <input type="text" id="name" name="name" placeholder="Jawaban Anda">
+          <input type="text" id="name" name="name" placeholder="Jawaban Anda" class="border-b border-slate-300 mt-7 w-1/2">
         </div>
       </div>
-      <div class="all-box form-box">
+      <div class="bg-white rounded-lg text-slate-950 border border-slate-300 my-2.5 p-6">
         <label for="age">Berapa umur anda?</label>
         <div>
-          <input type="number" id="age" name="age" placeholder="Jawaban Anda">
+          <input type="number" id="age" name="age" placeholder="Jawaban Anda" class="border-b border-slate-300 mt-7 w-1/2">
         </div>
       </div>
-      <div class="all-box form-box">
+      <div class="bg-white rounded-lg text-slate-950 border border-slate-300 my-2.5 p-6">
         <label>Apa jenis kelamin anda?</label>
         <div>
-          <input type="radio" id="gender1" name="gender" value="Laki-Laki">
+          <input type="radio" id="gender1" name="gender" value="Laki-Laki" class="mt-7 w-5 h-5 align-bottom">
           <label for="gender1">Laki-Laki</label>
           <div>
-            <input type="radio" id="gender2" name="gender" value="Perempuan">
+            <input type="radio" id="gender2" name="gender" value="Perempuan" class="mt-7 w-5 h-5 align-bottom">
             <label for="gender2">Perempuan</label>
           </div>
         </div>
       </div>
-      <div class="all-box form-box">
+      <div class="bg-white rounded-lg text-slate-950 border border-slate-300 my-2.5 p-6">
         <label>Apakah anda perokok?</label>
         <div>
-          <input type="radio" id="yes" name="smoker" value="Ya">
+          <input type="radio" id="yes" name="smoker" value="Ya" class="mt-7 w-5 h-5 align-bottom">
           <label for="yes">Ya</label>
           <div>
-            <input type="radio" id="no" name="smoker" value="Tidak">
+            <input type="radio" id="no" name="smoker" value="Tidak" class="mt-7 w-5 h-5 align-bottom">
             <label for="no">Tidak</label>
           </div>
         </div>
       </div>
-      <div class="all-box form-box">
+      <div class="bg-white rounded-lg text-slate-950 border border-slate-300 my-2.5 p-6">
         <label>Jika anda perokok, rokok apa yang anda pernah coba?</label>
         <div>
-          <div>
-            <input type="checkbox" id="gudang-garam" name="product" value="Gudang Garam Filter">
+          <div class="mt-7">
+            <input type="checkbox" id="gudang-garam" name="product" value="Gudang Garam Filter" class="w-5 h-5 align-bottom">
             <label for="gudang-garam">Gudang Garam Filter</label>
           </div>
-          <div>
-            <input type="checkbox" id="lucky-strike" name="product" value="Lucky Strike">
+          <div class="mt-7">
+            <input type="checkbox" id="lucky-strike" name="product" value="Lucky Strike" class="w-5 h-5 align-bottom">
             <label for="lucky-strike">Lucky Strike</label>
           </div>
-          <div>
-            <input type="checkbox" id="marlboro" name="product" value="Marlboro">
+          <div class="mt-7">
+            <input type="checkbox" id="marlboro" name="product" value="Marlboro" class="w-5 h-5 align-bottom">
             <label for="marlboro">Marlboro</label>
           </div>
-          <div>
-            <input type="checkbox" id="esse" name="product" value="Esse">
+          <div class="mt-7">
+            <input type="checkbox" id="esse" name="product" value="Esse" class="w-5 h-5 align-bottom">
             <label for="esse">Esse</label>
           </div>
         </div>
       </div>
       <div>
-        <button type="submit">Kirim</button>
-        <button type="reset">Kosongkan formulir</button>
+        <button type="submit" class="bg-indigo-600 text-white py-2.5 px-6 rounded-md border border-indigo-600">Kirim</button>
+        <button type="reset" class="text-indigo-600 float-right mt-2.5">Kosongkan formulir</button>
       </div>
     </form>
     <br>
